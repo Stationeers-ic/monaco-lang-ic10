@@ -7,6 +7,11 @@ export default {
 			value: 0,
 			kind: 1,
 		},
+		Count: {
+			literal: "LogicBatchMethod.Count",
+			value: 4,
+			kind: 1,
+		},
 		Maximum: {
 			literal: "LogicBatchMethod.Maximum",
 			value: 3,
@@ -74,6 +79,11 @@ export default {
 		FilterType: {
 			literal: "LogicSlotType.FilterType",
 			value: 25,
+			kind: 1,
+		},
+		FreeSlots: {
+			literal: "LogicSlotType.FreeSlots",
+			value: 31,
 			kind: 1,
 		},
 		Growth: {
@@ -196,6 +206,11 @@ export default {
 			value: 9,
 			kind: 1,
 		},
+		TotalSlots: {
+			literal: "LogicSlotType.TotalSlots",
+			value: 32,
+			kind: 1,
+		},
 		Volume: {
 			literal: "LogicSlotType.Volume",
 			value: 20,
@@ -211,6 +226,11 @@ export default {
 		Activate: {
 			literal: "LogicType.Activate",
 			value: 9,
+			kind: 1,
+		},
+		Advance: {
+			literal: "LogicType.Advance",
+			value: 361,
 			kind: 1,
 		},
 		AirRelease: {
@@ -373,6 +393,11 @@ export default {
 			value: 61,
 			kind: 1,
 		},
+		ContactSlotIndex: {
+			literal: "LogicType.ContactSlotIndex",
+			value: 282,
+			kind: 1,
+		},
 		ContactTypeId: {
 			literal: "LogicType.ContactTypeId",
 			value: 198,
@@ -381,6 +406,11 @@ export default {
 		CurrentCode: {
 			literal: "LogicType.CurrentCode",
 			value: 261,
+			kind: 1,
+		},
+		CurrentNodeType: {
+			literal: "LogicType.CurrentNodeType",
+			value: 352,
 			kind: 1,
 		},
 		CurrentResearchPodType: {
@@ -406,6 +436,16 @@ export default {
 		Discover: {
 			literal: "LogicType.Discover",
 			value: 255,
+			kind: 1,
+		},
+		Dispense: {
+			literal: "LogicType.Dispense",
+			value: 356,
+			kind: 1,
+		},
+		DispenseSlot: {
+			literal: "LogicType.DispenseSlot",
+			value: 357,
 			kind: 1,
 		},
 		DistanceAu: {
@@ -441,6 +481,16 @@ export default {
 		ElevatorSpeed: {
 			literal: "LogicType.ElevatorSpeed",
 			value: 39,
+			kind: 1,
+		},
+		EnergyConvected: {
+			literal: "LogicType.EnergyConvected",
+			value: 354,
+			kind: 1,
+		},
+		EnergyRadiated: {
+			literal: "LogicType.EnergyRadiated",
+			value: 355,
 			kind: 1,
 		},
 		EntityState: {
@@ -531,9 +581,19 @@ export default {
 			value: 99,
 			kind: 1,
 		},
+		Gravity: {
+			literal: "LogicType.Gravity",
+			value: 358,
+			kind: 1,
+		},
 		Harvest: {
 			literal: "LogicType.Harvest",
 			value: 69,
+			kind: 1,
+		},
+		HealthDamage: {
+			literal: "LogicType.HealthDamage",
+			value: 350,
 			kind: 1,
 		},
 		Horizontal: {
@@ -667,6 +727,11 @@ export default {
 		NextWeatherEventTime: {
 			literal: "LogicType.NextWeatherEventTime",
 			value: 97,
+			kind: 1,
+		},
+		NextWeatherHash: {
+			literal: "LogicType.NextWeatherHash",
+			value: 281,
 			kind: 1,
 		},
 		None: {
@@ -946,9 +1011,129 @@ export default {
 			value: 139,
 			kind: 1,
 		},
+		RatioHelium: {
+			literal: "LogicType.RatioHelium",
+			value: 286,
+			kind: 1,
+		},
+		RatioHeliumInput: {
+			literal: "LogicType.RatioHeliumInput",
+			value: 318,
+			kind: 1,
+		},
+		RatioHeliumInput2: {
+			literal: "LogicType.RatioHeliumInput2",
+			value: 319,
+			kind: 1,
+		},
+		RatioHeliumOutput: {
+			literal: "LogicType.RatioHeliumOutput",
+			value: 320,
+			kind: 1,
+		},
+		RatioHeliumOutput2: {
+			literal: "LogicType.RatioHeliumOutput2",
+			value: 321,
+			kind: 1,
+		},
+		RatioHydrazine: {
+			literal: "LogicType.RatioHydrazine",
+			value: 283,
+			kind: 1,
+		},
+		RatioHydrazineInput: {
+			literal: "LogicType.RatioHydrazineInput",
+			value: 306,
+			kind: 1,
+		},
+		RatioHydrazineInput2: {
+			literal: "LogicType.RatioHydrazineInput2",
+			value: 307,
+			kind: 1,
+		},
+		RatioHydrazineOutput: {
+			literal: "LogicType.RatioHydrazineOutput",
+			value: 308,
+			kind: 1,
+		},
+		RatioHydrazineOutput2: {
+			literal: "LogicType.RatioHydrazineOutput2",
+			value: 309,
+			kind: 1,
+		},
+		RatioHydrochloricAcid: {
+			literal: "LogicType.RatioHydrochloricAcid",
+			value: 290,
+			kind: 1,
+		},
+		RatioHydrochloricAcidInput: {
+			literal: "LogicType.RatioHydrochloricAcidInput",
+			value: 334,
+			kind: 1,
+		},
+		RatioHydrochloricAcidInput2: {
+			literal: "LogicType.RatioHydrochloricAcidInput2",
+			value: 335,
+			kind: 1,
+		},
+		RatioHydrochloricAcidOutput: {
+			literal: "LogicType.RatioHydrochloricAcidOutput",
+			value: 336,
+			kind: 1,
+		},
+		RatioHydrochloricAcidOutput2: {
+			literal: "LogicType.RatioHydrochloricAcidOutput2",
+			value: 337,
+			kind: 1,
+		},
 		RatioHydrogen: {
 			literal: "LogicType.RatioHydrogen",
 			value: 252,
+			kind: 1,
+		},
+		RatioHydrogenInput: {
+			literal: "LogicType.RatioHydrogenInput",
+			value: 294,
+			kind: 1,
+		},
+		RatioHydrogenInput2: {
+			literal: "LogicType.RatioHydrogenInput2",
+			value: 295,
+			kind: 1,
+		},
+		RatioHydrogenOutput: {
+			literal: "LogicType.RatioHydrogenOutput",
+			value: 296,
+			kind: 1,
+		},
+		RatioHydrogenOutput2: {
+			literal: "LogicType.RatioHydrogenOutput2",
+			value: 297,
+			kind: 1,
+		},
+		RatioLiquidAlcohol: {
+			literal: "LogicType.RatioLiquidAlcohol",
+			value: 285,
+			kind: 1,
+		},
+		RatioLiquidAlcoholInput: {
+			literal: "LogicType.RatioLiquidAlcoholInput",
+			value: 314,
+			kind: 1,
+		},
+		RatioLiquidAlcoholInput2: {
+			literal: "LogicType.RatioLiquidAlcoholInput2",
+			value: 315,
+			kind: 1,
+		},
+		RatioLiquidAlcoholOutput: {
+			literal: "LogicType.RatioLiquidAlcoholOutput",
+			value: 316,
+			kind: 1,
+		},
+		RatioLiquidAlcoholOutput2: {
+			literal: "LogicType.RatioLiquidAlcoholOutput2",
+			value: 317,
 			kind: 1,
 		},
 		RatioLiquidCarbonDioxide: {
@@ -976,9 +1161,104 @@ export default {
 			value: 203,
 			kind: 1,
 		},
+		RatioLiquidHydrazine: {
+			literal: "LogicType.RatioLiquidHydrazine",
+			value: 284,
+			kind: 1,
+		},
+		RatioLiquidHydrazineInput: {
+			literal: "LogicType.RatioLiquidHydrazineInput",
+			value: 310,
+			kind: 1,
+		},
+		RatioLiquidHydrazineInput2: {
+			literal: "LogicType.RatioLiquidHydrazineInput2",
+			value: 311,
+			kind: 1,
+		},
+		RatioLiquidHydrazineOutput: {
+			literal: "LogicType.RatioLiquidHydrazineOutput",
+			value: 312,
+			kind: 1,
+		},
+		RatioLiquidHydrazineOutput2: {
+			literal: "LogicType.RatioLiquidHydrazineOutput2",
+			value: 313,
+			kind: 1,
+		},
+		RatioLiquidHydrochloricAcid: {
+			literal: "LogicType.RatioLiquidHydrochloricAcid",
+			value: 291,
+			kind: 1,
+		},
+		RatioLiquidHydrochloricAcidInput: {
+			literal: "LogicType.RatioLiquidHydrochloricAcidInput",
+			value: 338,
+			kind: 1,
+		},
+		RatioLiquidHydrochloricAcidInput2: {
+			literal: "LogicType.RatioLiquidHydrochloricAcidInput2",
+			value: 339,
+			kind: 1,
+		},
+		RatioLiquidHydrochloricAcidOutput: {
+			literal: "LogicType.RatioLiquidHydrochloricAcidOutput",
+			value: 340,
+			kind: 1,
+		},
+		RatioLiquidHydrochloricAcidOutput2: {
+			literal: "LogicType.RatioLiquidHydrochloricAcidOutput2",
+			value: 341,
+			kind: 1,
+		},
 		RatioLiquidHydrogen: {
 			literal: "LogicType.RatioLiquidHydrogen",
 			value: 253,
+			kind: 1,
+		},
+		RatioLiquidHydrogenInput: {
+			literal: "LogicType.RatioLiquidHydrogenInput",
+			value: 298,
+			kind: 1,
+		},
+		RatioLiquidHydrogenInput2: {
+			literal: "LogicType.RatioLiquidHydrogenInput2",
+			value: 299,
+			kind: 1,
+		},
+		RatioLiquidHydrogenOutput: {
+			literal: "LogicType.RatioLiquidHydrogenOutput",
+			value: 300,
+			kind: 1,
+		},
+		RatioLiquidHydrogenOutput2: {
+			literal: "LogicType.RatioLiquidHydrogenOutput2",
+			value: 301,
+			kind: 1,
+		},
+		RatioLiquidMethane: {
+			literal: "LogicType.RatioLiquidMethane",
+			value: 188,
+			kind: 1,
+		},
+		RatioLiquidMethaneInput: {
+			literal: "LogicType.RatioLiquidMethaneInput",
+			value: 189,
+			kind: 1,
+		},
+		RatioLiquidMethaneInput2: {
+			literal: "LogicType.RatioLiquidMethaneInput2",
+			value: 190,
+			kind: 1,
+		},
+		RatioLiquidMethaneOutput: {
+			literal: "LogicType.RatioLiquidMethaneOutput",
+			value: 191,
+			kind: 1,
+		},
+		RatioLiquidMethaneOutput2: {
+			literal: "LogicType.RatioLiquidMethaneOutput2",
+			value: 192,
 			kind: 1,
 		},
 		RatioLiquidNitrogen: {
@@ -1056,6 +1336,31 @@ export default {
 			value: 187,
 			kind: 1,
 		},
+		RatioLiquidOzone: {
+			literal: "LogicType.RatioLiquidOzone",
+			value: 293,
+			kind: 1,
+		},
+		RatioLiquidOzoneInput: {
+			literal: "LogicType.RatioLiquidOzoneInput",
+			value: 346,
+			kind: 1,
+		},
+		RatioLiquidOzoneInput2: {
+			literal: "LogicType.RatioLiquidOzoneInput2",
+			value: 347,
+			kind: 1,
+		},
+		RatioLiquidOzoneOutput: {
+			literal: "LogicType.RatioLiquidOzoneOutput",
+			value: 348,
+			kind: 1,
+		},
+		RatioLiquidOzoneOutput2: {
+			literal: "LogicType.RatioLiquidOzoneOutput2",
+			value: 349,
+			kind: 1,
+		},
 		RatioLiquidPollutant: {
 			literal: "LogicType.RatioLiquidPollutant",
 			value: 204,
@@ -1081,29 +1386,79 @@ export default {
 			value: 208,
 			kind: 1,
 		},
-		RatioLiquidVolatiles: {
-			literal: "LogicType.RatioLiquidVolatiles",
-			value: 188,
+		RatioLiquidSilanol: {
+			literal: "LogicType.RatioLiquidSilanol",
+			value: 289,
 			kind: 1,
 		},
-		RatioLiquidVolatilesInput: {
-			literal: "LogicType.RatioLiquidVolatilesInput",
-			value: 189,
+		RatioLiquidSilanolInput: {
+			literal: "LogicType.RatioLiquidSilanolInput",
+			value: 330,
 			kind: 1,
 		},
-		RatioLiquidVolatilesInput2: {
-			literal: "LogicType.RatioLiquidVolatilesInput2",
-			value: 190,
+		RatioLiquidSilanolInput2: {
+			literal: "LogicType.RatioLiquidSilanolInput2",
+			value: 331,
 			kind: 1,
 		},
-		RatioLiquidVolatilesOutput: {
-			literal: "LogicType.RatioLiquidVolatilesOutput",
-			value: 191,
+		RatioLiquidSilanolOutput: {
+			literal: "LogicType.RatioLiquidSilanolOutput",
+			value: 332,
 			kind: 1,
 		},
-		RatioLiquidVolatilesOutput2: {
-			literal: "LogicType.RatioLiquidVolatilesOutput2",
-			value: 192,
+		RatioLiquidSilanolOutput2: {
+			literal: "LogicType.RatioLiquidSilanolOutput2",
+			value: 333,
+			kind: 1,
+		},
+		RatioLiquidSodiumChloride: {
+			literal: "LogicType.RatioLiquidSodiumChloride",
+			value: 287,
+			kind: 1,
+		},
+		RatioLiquidSodiumChlorideInput: {
+			literal: "LogicType.RatioLiquidSodiumChlorideInput",
+			value: 322,
+			kind: 1,
+		},
+		RatioLiquidSodiumChlorideInput2: {
+			literal: "LogicType.RatioLiquidSodiumChlorideInput2",
+			value: 323,
+			kind: 1,
+		},
+		RatioLiquidSodiumChlorideOutput: {
+			literal: "LogicType.RatioLiquidSodiumChlorideOutput",
+			value: 324,
+			kind: 1,
+		},
+		RatioLiquidSodiumChlorideOutput2: {
+			literal: "LogicType.RatioLiquidSodiumChlorideOutput2",
+			value: 325,
+			kind: 1,
+		},
+		RatioMethane: {
+			literal: "LogicType.RatioMethane",
+			value: 18,
+			kind: 1,
+		},
+		RatioMethaneInput: {
+			literal: "LogicType.RatioMethaneInput",
+			value: 112,
+			kind: 1,
+		},
+		RatioMethaneInput2: {
+			literal: "LogicType.RatioMethaneInput2",
+			value: 122,
+			kind: 1,
+		},
+		RatioMethaneOutput: {
+			literal: "LogicType.RatioMethaneOutput",
+			value: 132,
+			kind: 1,
+		},
+		RatioMethaneOutput2: {
+			literal: "LogicType.RatioMethaneOutput2",
+			value: 142,
 			kind: 1,
 		},
 		RatioNitrogen: {
@@ -1181,6 +1536,31 @@ export default {
 			value: 138,
 			kind: 1,
 		},
+		RatioOzone: {
+			literal: "LogicType.RatioOzone",
+			value: 292,
+			kind: 1,
+		},
+		RatioOzoneInput: {
+			literal: "LogicType.RatioOzoneInput",
+			value: 342,
+			kind: 1,
+		},
+		RatioOzoneInput2: {
+			literal: "LogicType.RatioOzoneInput2",
+			value: 343,
+			kind: 1,
+		},
+		RatioOzoneOutput: {
+			literal: "LogicType.RatioOzoneOutput",
+			value: 344,
+			kind: 1,
+		},
+		RatioOzoneOutput2: {
+			literal: "LogicType.RatioOzoneOutput2",
+			value: 345,
+			kind: 1,
+		},
 		RatioPollutant: {
 			literal: "LogicType.RatioPollutant",
 			value: 17,
@@ -1211,6 +1591,51 @@ export default {
 			value: 254,
 			kind: 1,
 		},
+		RatioPollutedWaterInput: {
+			literal: "LogicType.RatioPollutedWaterInput",
+			value: 302,
+			kind: 1,
+		},
+		RatioPollutedWaterInput2: {
+			literal: "LogicType.RatioPollutedWaterInput2",
+			value: 303,
+			kind: 1,
+		},
+		RatioPollutedWaterOutput: {
+			literal: "LogicType.RatioPollutedWaterOutput",
+			value: 304,
+			kind: 1,
+		},
+		RatioPollutedWaterOutput2: {
+			literal: "LogicType.RatioPollutedWaterOutput2",
+			value: 305,
+			kind: 1,
+		},
+		RatioSilanol: {
+			literal: "LogicType.RatioSilanol",
+			value: 288,
+			kind: 1,
+		},
+		RatioSilanolInput: {
+			literal: "LogicType.RatioSilanolInput",
+			value: 326,
+			kind: 1,
+		},
+		RatioSilanolInput2: {
+			literal: "LogicType.RatioSilanolInput2",
+			value: 327,
+			kind: 1,
+		},
+		RatioSilanolOutput: {
+			literal: "LogicType.RatioSilanolOutput",
+			value: 328,
+			kind: 1,
+		},
+		RatioSilanolOutput2: {
+			literal: "LogicType.RatioSilanolOutput2",
+			value: 329,
+			kind: 1,
+		},
 		RatioSteam: {
 			literal: "LogicType.RatioSteam",
 			value: 193,
@@ -1234,31 +1659,6 @@ export default {
 		RatioSteamOutput2: {
 			literal: "LogicType.RatioSteamOutput2",
 			value: 197,
-			kind: 1,
-		},
-		RatioVolatiles: {
-			literal: "LogicType.RatioVolatiles",
-			value: 18,
-			kind: 1,
-		},
-		RatioVolatilesInput: {
-			literal: "LogicType.RatioVolatilesInput",
-			value: 112,
-			kind: 1,
-		},
-		RatioVolatilesInput2: {
-			literal: "LogicType.RatioVolatilesInput2",
-			value: 122,
-			kind: 1,
-		},
-		RatioVolatilesOutput: {
-			literal: "LogicType.RatioVolatilesOutput",
-			value: 132,
-			kind: 1,
-		},
-		RatioVolatilesOutput2: {
-			literal: "LogicType.RatioVolatilesOutput2",
-			value: 142,
 			kind: 1,
 		},
 		RatioWater: {
@@ -1356,9 +1756,19 @@ export default {
 			value: 91,
 			kind: 1,
 		},
+		SettingInput2: {
+			literal: "LogicType.SettingInput2",
+			value: 359,
+			kind: 1,
+		},
 		SettingOutput: {
 			literal: "LogicType.SettingOutput",
 			value: 92,
+			kind: 1,
+		},
+		SettingOutput2: {
+			literal: "LogicType.SettingOutput2",
+			value: 360,
 			kind: 1,
 		},
 		SignalID: {
@@ -1421,9 +1831,19 @@ export default {
 			value: 156,
 			kind: 1,
 		},
+		StunDamage: {
+			literal: "LogicType.StunDamage",
+			value: 351,
+			kind: 1,
+		},
 		Survey: {
 			literal: "LogicType.Survey",
 			value: 257,
+			kind: 1,
+		},
+		TargetNodeType: {
+			literal: "LogicType.TargetNodeType",
+			value: 353,
 			kind: 1,
 		},
 		TargetPadIndex: {

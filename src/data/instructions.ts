@@ -336,6 +336,10 @@ export default [
 		preview: "ceil r? a(r?|num)",
 	},
 	{
+		name: "clamp",
+		preview: "clamp r? a(r?|num) min(r?|num) max(r?|num)",
+	},
+	{
 		name: "clr",
 		snippet: "${0:d0}",
 		preview: "clr d?",
@@ -549,6 +553,14 @@ export default [
 		preview: "rmap r? d? reagentHash(r?|num)",
 	},
 	{
+		name: "rol",
+		preview: "rol r? a(r?|num) b(r?|num)",
+	},
+	{
+		name: "ror",
+		preview: "ror r? a(r?|num) b(r?|num)",
+	},
+	{
 		name: "round",
 		snippet: "${1:r0} $0",
 		preview: "round r? a(r?|num)",
@@ -622,6 +634,10 @@ export default [
 		name: "sgez",
 		snippet: "${1:r0} $0",
 		preview: "sgez r? a(r?|num)",
+	},
+	{
+		name: "sgn",
+		preview: "sgn r? a(r?|num)",
 	},
 	{
 		name: "sgt",

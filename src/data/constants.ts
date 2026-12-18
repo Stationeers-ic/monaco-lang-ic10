@@ -119,23 +119,6 @@ export default {
 			kind: 1,
 		},
 	},
-	ContactTier: {
-		Close: {
-			literal: "ContactTier.Close",
-			value: 0,
-			kind: 1,
-		},
-		Far: {
-			literal: "ContactTier.Far",
-			value: 2,
-			kind: 1,
-		},
-		Medium: {
-			literal: "ContactTier.Medium",
-			value: 1,
-			kind: 1,
-		},
-	},
 	DaylightSensorMode: {
 		Default: {
 			literal: "DaylightSensorMode.Default",
@@ -174,6 +157,11 @@ export default {
 			value: 0,
 			kind: 1,
 		},
+		Degrees: {
+			literal: "DisplayMode.Degrees",
+			value: 16,
+			kind: 1,
+		},
 		Fahrenheit: {
 			literal: "DisplayMode.Fahrenheit",
 			value: 11,
@@ -202,6 +190,11 @@ export default {
 		Mol: {
 			literal: "DisplayMode.Mol",
 			value: 13,
+			kind: 1,
+		},
+		Newtons: {
+			literal: "DisplayMode.Newtons",
+			value: 15,
 			kind: 1,
 		},
 		Pa: {
@@ -269,6 +262,18 @@ export default {
 			kind: 1,
 		},
 	},
+	FiltrationMode: {
+		Active: {
+			literal: "FiltrationMode.Active",
+			value: 1,
+			kind: 1,
+		},
+		Idle: {
+			literal: "FiltrationMode.Idle",
+			value: 0,
+			kind: 1,
+		},
+	},
 	GasType: {
 		Air: {
 			literal: "GasType.Air",
@@ -285,9 +290,29 @@ export default {
 			value: 9,
 			kind: 1,
 		},
+		Helium: {
+			literal: "GasType.Helium",
+			value: 1048576,
+			kind: 1,
+		},
+		Hydrazine: {
+			literal: "GasType.Hydrazine",
+			value: 131072,
+			kind: 1,
+		},
+		HydrochloricAcid: {
+			literal: "GasType.HydrochloricAcid",
+			value: 16777216,
+			kind: 1,
+		},
 		Hydrogen: {
 			literal: "GasType.Hydrogen",
 			value: 16384,
+			kind: 1,
+		},
+		LiquidAlcohol: {
+			literal: "GasType.LiquidAlcohol",
+			value: 524288,
 			kind: 1,
 		},
 		LiquidCarbonDioxide: {
@@ -295,9 +320,24 @@ export default {
 			value: 2048,
 			kind: 1,
 		},
+		LiquidHydrazine: {
+			literal: "GasType.LiquidHydrazine",
+			value: 262144,
+			kind: 1,
+		},
+		LiquidHydrochloricAcid: {
+			literal: "GasType.LiquidHydrochloricAcid",
+			value: 33554432,
+			kind: 1,
+		},
 		LiquidHydrogen: {
 			literal: "GasType.LiquidHydrogen",
 			value: 32768,
+			kind: 1,
+		},
+		LiquidMethane: {
+			literal: "GasType.LiquidMethane",
+			value: 512,
 			kind: 1,
 		},
 		LiquidNitrogen: {
@@ -315,14 +355,29 @@ export default {
 			value: 256,
 			kind: 1,
 		},
+		LiquidOzone: {
+			literal: "GasType.LiquidOzone",
+			value: 134217728,
+			kind: 1,
+		},
 		LiquidPollutant: {
 			literal: "GasType.LiquidPollutant",
 			value: 4096,
 			kind: 1,
 		},
-		LiquidVolatiles: {
-			literal: "GasType.LiquidVolatiles",
-			value: 512,
+		LiquidSilanol: {
+			literal: "GasType.LiquidSilanol",
+			value: 8388608,
+			kind: 1,
+		},
+		LiquidSodiumChloride: {
+			literal: "GasType.LiquidSodiumChloride",
+			value: 2097152,
+			kind: 1,
+		},
+		Methane: {
+			literal: "GasType.Methane",
+			value: 8,
 			kind: 1,
 		},
 		Nitrogen: {
@@ -340,6 +395,11 @@ export default {
 			value: 1,
 			kind: 1,
 		},
+		Ozone: {
+			literal: "GasType.Ozone",
+			value: 67108864,
+			kind: 1,
+		},
 		Pollutant: {
 			literal: "GasType.Pollutant",
 			value: 16,
@@ -350,6 +410,11 @@ export default {
 			value: 65536,
 			kind: 1,
 		},
+		Silanol: {
+			literal: "GasType.Silanol",
+			value: 4194304,
+			kind: 1,
+		},
 		Steam: {
 			literal: "GasType.Steam",
 			value: 1024,
@@ -358,11 +423,6 @@ export default {
 		Undefined: {
 			literal: "GasType.Undefined",
 			value: 0,
-			kind: 1,
-		},
-		Volatiles: {
-			literal: "GasType.Volatiles",
-			value: 8,
 			kind: 1,
 		},
 		Water: {
@@ -380,6 +440,43 @@ export default {
 		Prefab: {
 			literal: "HashType.Prefab",
 			value: 0,
+			kind: 1,
+		},
+	},
+	NodeType: {
+		Entry: {
+			literal: "NodeType.Entry",
+			value: 1,
+			kind: 1,
+		},
+		Generated: {
+			literal: "NodeType.Generated",
+			value: 3,
+			kind: 1,
+		},
+		LaunchPad: {
+			literal: "NodeType.LaunchPad",
+			value: 4,
+			kind: 1,
+		},
+		LowOrbitHub: {
+			literal: "NodeType.LowOrbitHub",
+			value: 5,
+			kind: 1,
+		},
+		LowOrbitLaunchPad: {
+			literal: "NodeType.LowOrbitLaunchPad",
+			value: 6,
+			kind: 1,
+		},
+		None: {
+			literal: "NodeType.None",
+			value: 0,
+			kind: 1,
+		},
+		Static: {
+			literal: "NodeType.Static",
+			value: 2,
 			kind: 1,
 		},
 	},
@@ -557,9 +654,19 @@ export default {
 			value: 1,
 			kind: 1,
 		},
+		SurfaceScan: {
+			literal: "RocketMode.SurfaceScan",
+			value: 7,
+			kind: 1,
+		},
 		Survey: {
 			literal: "RocketMode.Survey",
 			value: 3,
+			kind: 1,
+		},
+		Transfer: {
+			literal: "RocketMode.Transfer",
+			value: 8,
 			kind: 1,
 		},
 	},
@@ -631,6 +738,11 @@ export default {
 		Appliance: {
 			literal: "SlotClass.Appliance",
 			value: 18,
+			kind: 1,
+		},
+		AutoInjector: {
+			literal: "SlotClass.AutoInjector",
+			value: 43,
 			kind: 1,
 		},
 		Back: {
