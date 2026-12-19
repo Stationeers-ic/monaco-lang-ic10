@@ -1,0 +1,14 @@
+[fmt]
+endOfLine = "lf"
+printWidth = 120
+tabWidth = 4
+useTabs = true
+semi = false
+singleQuote = false
+trailingComma = "all"
+sortImports = true
+
+[lint.rules]
+"@typescript-eslint/no-explicit-any" = "off"
+"@typescript-eslint/no-non-null-assertion" = "off"
+"@typescript-eslint/no-unused-vars" = "off"

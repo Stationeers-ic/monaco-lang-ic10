@@ -1,0 +1,5 @@
+dist/
+node_modules/
+src/data/constants.ts
+src/data/instructions.ts
+src/data/logic.ts

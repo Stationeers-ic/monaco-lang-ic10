@@ -1,7 +1,8 @@
 import type { languages } from "monaco-editor"
+
+import type { suggestionFunction } from "."
 import rawInstructions from "../data/instructions"
 import i18n from "../data/locale"
-import type { suggestionFunction } from "."
 
 const cachedInstructions: {
 	cache: Map<string, Omit<languages.CompletionItem, "range">>

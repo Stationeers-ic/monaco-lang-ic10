@@ -1,4 +1,5 @@
 import * as monaco from "monaco-editor"
+
 import { registerLanguage } from "../../src"
 
 // Monaco editor is loaded via AMD in index.html

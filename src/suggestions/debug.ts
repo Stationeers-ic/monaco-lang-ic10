@@ -1,4 +1,5 @@
 import type { languages } from "monaco-editor"
+
 import type { suggestionFunction } from "."
 
 const debugFunctions = [

@@ -1,7 +1,4 @@
 {
-	// "editor.codeActionsOnSave": {
-	// 	"source.fixAll.biome": "always"
-	// },
 	"editor.formatOnPaste": false,
 	"i18n-ally.localesPaths": ["src/data/locale"]
 }

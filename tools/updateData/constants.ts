@@ -1,7 +1,9 @@
 import { writeFile } from "node:fs/promises"
+
 import z from "zod"
-import { kindEnum } from "../../src/enums"
+
 import { row } from "."
+import { kindEnum } from "../../src/enums"
 
 export default async function updateLogicAndConstants() {
 	const constants = await fetch("https://assets.ic10.dev/languages/EN/constants.json").then((res) => res.json())

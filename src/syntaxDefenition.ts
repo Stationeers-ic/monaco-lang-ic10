@@ -1,4 +1,5 @@
 import type { languages } from "monaco-editor"
+
 import { isConstant, type nestedData } from "./data"
 import rawConstants from "./data/constants"
 import rawInstructions from "./data/instructions"

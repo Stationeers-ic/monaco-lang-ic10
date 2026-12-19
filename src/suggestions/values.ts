@@ -1,10 +1,11 @@
 import type { languages } from "monaco-editor"
+
+import type { suggestionFunction } from "."
 import { type constant, isConstant, type nestedData } from "../data"
 import rawConstants from "../data/constants"
 import i18n from "../data/locale"
 import rawLogic from "../data/logic"
 import { kindEnum } from "../enums"
-import type { suggestionFunction } from "."
 
 const cachedValues: {
 	cache: Map<string, Omit<languages.CompletionItem, "range">>

@@ -1,5 +1,6 @@
 // scan https://assets.ic10.dev/languages/[]/ for locale files and generate a summary file listing available locales
 import { writeFile } from "node:fs/promises"
+
 import { stringifyHtml } from "."
 
 const locales = [

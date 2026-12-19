@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 	<head>
 		<meta charset="UTF-8" />
@@ -32,16 +32,16 @@
 		<script type="module" src="./index.ts"></script>
 		<script>
 			// Hot reload WebSocket connection
-			const ws = new WebSocket("ws://localhost:3000/__hot_reload");
+			const ws = new WebSocket("ws://localhost:3000/__hot_reload")
 			ws.addEventListener("message", (event) => {
 				if (event.data === "reload") {
-					console.log("Files changed, reloading...");
-					location.reload();
+					console.log("Files changed, reloading...")
+					location.reload()
 				}
-			});
+			})
 			ws.addEventListener("close", () => {
-				console.log("Hot reload disconnected");
-			});
+				console.log("Hot reload disconnected")
+			})
 		</script>
 	</body>
 </html>

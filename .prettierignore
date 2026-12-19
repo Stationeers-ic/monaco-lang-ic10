@@ -1,0 +1,6 @@
+dist/
+node_modules/
+src/data/locale/*.json
+src/data/constants.ts
+src/data/instructions.ts
+src/data/logic.ts
